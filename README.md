@@ -1,2 +1,17 @@
-# Season-4-Team-stars-ID-6
-Official isolated research repository for Team stars (NADENDLA MAHAMMAD ABBAS) — National Research &amp; Cloud Innovation Challenge Season 4 by 3SVK
+🚀 3SVK Season 4 Workspace — Team stars
+Welcome to the official project repository for Team stars in the 3SVK National Research & Innovation Challenge Season 4.
+
+👥 Team Roster & Details
+Team Name: stars
+Institution: Annamacharya Institute of Technology and Sciences, Rajampet
+
+Team Leader: Nadendla Mahammad Abbas
+Branch: B.Tech Computer Science and Engineering (3rd Year)
+GitHub Profile: https://github.com/nadendlamahammadabbas
+
+📁 Repository Structure & Submission Requirements
+All project components must be committed inside this repository:
+
+paper.md — Technical Write-up / Research Paper submission
+/src/ — Source Code, Jupyter Notebooks, and Implementation Scripts
+/assets/ — Diagrams, Documentation, and Media Assets
