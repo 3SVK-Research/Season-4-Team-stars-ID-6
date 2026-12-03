@@ -1,0 +1,777 @@
+{
+  "generatedAt": "2026-12-03T15:17:57.844Z",
+  "boundingBoxSweep": [
+    {
+      "body": "moon",
+      "radiusKm": 1737.4,
+      "lat": 0,
+      "deltaLat": 1.6488,
+      "deltaLon": 1.6488,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1
+    },
+    {
+      "body": "moon",
+      "radiusKm": 1737.4,
+      "lat": 30,
+      "deltaLat": 1.6488,
+      "deltaLon": 1.904,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1.155
+    },
+    {
+      "body": "moon",
+      "radiusKm": 1737.4,
+      "lat": 60,
+      "deltaLat": 1.6488,
+      "deltaLon": 3.2978,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 2
+    },
+    {
+      "body": "moon",
+      "radiusKm": 1737.4,
+      "lat": 75,
+      "deltaLat": 1.6488,
+      "deltaLon": 6.3708,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 3.864
+    },
+    {
+      "body": "moon",
+      "radiusKm": 1737.4,
+      "lat": 85,
+      "deltaLat": 1.6488,
+      "deltaLon": 18.919,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 11.474
+    },
+    {
+      "body": "mars",
+      "radiusKm": 3389.5,
+      "lat": 0,
+      "deltaLat": 0.8452,
+      "deltaLon": 0.8452,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1
+    },
+    {
+      "body": "mars",
+      "radiusKm": 3389.5,
+      "lat": 30,
+      "deltaLat": 0.8452,
+      "deltaLon": 0.976,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1.155
+    },
+    {
+      "body": "mars",
+      "radiusKm": 3389.5,
+      "lat": 60,
+      "deltaLat": 0.8452,
+      "deltaLon": 1.6904,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 2
+    },
+    {
+      "body": "mars",
+      "radiusKm": 3389.5,
+      "lat": 75,
+      "deltaLat": 0.8452,
+      "deltaLon": 3.2656,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 3.864
+    },
+    {
+      "body": "mars",
+      "radiusKm": 3389.5,
+      "lat": 85,
+      "deltaLat": 0.8452,
+      "deltaLon": 9.6976,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 11.474
+    },
+    {
+      "body": "earth",
+      "radiusKm": 6371,
+      "lat": 0,
+      "deltaLat": 0.4496,
+      "deltaLon": 0.4496,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1
+    },
+    {
+      "body": "earth",
+      "radiusKm": 6371,
+      "lat": 30,
+      "deltaLat": 0.4496,
+      "deltaLon": 0.5192,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1.155
+    },
+    {
+      "body": "earth",
+      "radiusKm": 6371,
+      "lat": 60,
+      "deltaLat": 0.4496,
+      "deltaLon": 0.8994,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 2
+    },
+    {
+      "body": "earth",
+      "radiusKm": 6371,
+      "lat": 75,
+      "deltaLat": 0.4496,
+      "deltaLon": 1.7374,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 3.864
+    },
+    {
+      "body": "earth",
+      "radiusKm": 6371,
+      "lat": 85,
+      "deltaLat": 0.4496,
+      "deltaLon": 5.1592,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 11.475
+    },
+    {
+      "body": "mercury",
+      "radiusKm": 2439.7,
+      "lat": 0,
+      "deltaLat": 1.1742,
+      "deltaLon": 1.1742,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1
+    },
+    {
+      "body": "mercury",
+      "radiusKm": 2439.7,
+      "lat": 30,
+      "deltaLat": 1.1742,
+      "deltaLon": 1.3558,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1.155
+    },
+    {
+      "body": "mercury",
+      "radiusKm": 2439.7,
+      "lat": 60,
+      "deltaLat": 1.1742,
+      "deltaLon": 2.3484,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 2
+    },
+    {
+      "body": "mercury",
+      "radiusKm": 2439.7,
+      "lat": 75,
+      "deltaLat": 1.1742,
+      "deltaLon": 4.537,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 3.864
+    },
+    {
+      "body": "mercury",
+      "radiusKm": 2439.7,
+      "lat": 85,
+      "deltaLat": 1.1742,
+      "deltaLon": 13.4728,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 11.474
+    },
+    {
+      "body": "venus",
+      "radiusKm": 6051.8,
+      "lat": 0,
+      "deltaLat": 0.4734,
+      "deltaLon": 0.4734,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1
+    },
+    {
+      "body": "venus",
+      "radiusKm": 6051.8,
+      "lat": 30,
+      "deltaLat": 0.4734,
+      "deltaLon": 0.5466,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 1.155
+    },
+    {
+      "body": "venus",
+      "radiusKm": 6051.8,
+      "lat": 60,
+      "deltaLat": 0.4734,
+      "deltaLon": 0.9468,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 2
+    },
+    {
+      "body": "venus",
+      "radiusKm": 6051.8,
+      "lat": 75,
+      "deltaLat": 0.4734,
+      "deltaLon": 1.829,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 3.864
+    },
+    {
+      "body": "venus",
+      "radiusKm": 6051.8,
+      "lat": 85,
+      "deltaLat": 0.4734,
+      "deltaLon": 5.4314,
+      "spanKm": 50,
+      "aspectRatio": "1:1",
+      "convergenceRatio": 11.473
+    }
+  ],
+  "environmentalSweep": [
+    {
+      "body": "moon",
+      "lat": -85,
+      "avgTempNumeric": -203,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 56.3,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": -70,
+      "avgTempNumeric": -58.5,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 45.1,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": -45,
+      "avgTempNumeric": -31.5,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 50.6,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": -15,
+      "avgTempNumeric": -10,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 54.5,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": 0,
+      "avgTempNumeric": -5,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 55,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": 15,
+      "avgTempNumeric": -10,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 54.5,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": 45,
+      "avgTempNumeric": -31.5,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 50.6,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": 70,
+      "avgTempNumeric": -58.5,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 45.1,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "moon",
+      "lat": 85,
+      "avgTempNumeric": -203,
+      "radiationNumeric": 1.36,
+      "sustainabilityScore": 71.3,
+      "gravity": "1.62 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": -85,
+      "avgTempNumeric": -81.3,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": -70,
+      "avgTempNumeric": -70.6,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": -45,
+      "avgTempNumeric": -54.4,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": -15,
+      "avgTempNumeric": -39.7,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": 0,
+      "avgTempNumeric": -35,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": 15,
+      "avgTempNumeric": -39.7,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": 45,
+      "avgTempNumeric": -54.4,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": 70,
+      "avgTempNumeric": -70.6,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mars",
+      "lat": 85,
+      "avgTempNumeric": -81.3,
+      "radiationNumeric": 0.64,
+      "sustainabilityScore": 55,
+      "gravity": "3.71 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": -85,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": -70,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": -45,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": -15,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": 0,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": 15,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": 45,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": 70,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "earth",
+      "lat": 85,
+      "avgTempNumeric": 15,
+      "radiationNumeric": 0.008,
+      "sustainabilityScore": 95,
+      "gravity": "9.81 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": -85,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": -70,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": -45,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": -15,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": 0,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": 15,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": 45,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": 70,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "mercury",
+      "lat": 85,
+      "avgTempNumeric": 167,
+      "radiationNumeric": 2.45,
+      "sustainabilityScore": 18,
+      "gravity": "3.7 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": -85,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": -70,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": -45,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": -15,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": 0,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": 15,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": 45,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": 70,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    },
+    {
+      "body": "venus",
+      "lat": 85,
+      "avgTempNumeric": 464,
+      "radiationNumeric": 0.01,
+      "sustainabilityScore": 8,
+      "gravity": "8.87 m/s²",
+      "provenance": "measured"
+    }
+  ],
+  "habitabilityInvariants": [
+    {
+      "body": "moon",
+      "lat": 0,
+      "regime": "equatorial",
+      "overallSuitabilityScore": 54,
+      "nonLivingCount": 3,
+      "viableCount": 3,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "moon",
+      "lat": 78,
+      "regime": "polar",
+      "overallSuitabilityScore": 78,
+      "nonLivingCount": 3,
+      "viableCount": 3,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "mars",
+      "lat": 0,
+      "regime": "equatorial",
+      "overallSuitabilityScore": 68,
+      "nonLivingCount": 3,
+      "viableCount": 3,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "mars",
+      "lat": 78,
+      "regime": "polar",
+      "overallSuitabilityScore": 68,
+      "nonLivingCount": 3,
+      "viableCount": 3,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "earth",
+      "lat": 0,
+      "regime": "equatorial",
+      "overallSuitabilityScore": 96,
+      "nonLivingCount": 1,
+      "viableCount": 1,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "earth",
+      "lat": 78,
+      "regime": "polar",
+      "overallSuitabilityScore": 96,
+      "nonLivingCount": 1,
+      "viableCount": 1,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "mercury",
+      "lat": 0,
+      "regime": "equatorial",
+      "overallSuitabilityScore": 28,
+      "nonLivingCount": 1,
+      "viableCount": 1,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "mercury",
+      "lat": 78,
+      "regime": "polar",
+      "overallSuitabilityScore": 28,
+      "nonLivingCount": 1,
+      "viableCount": 1,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "venus",
+      "lat": 0,
+      "regime": "equatorial",
+      "overallSuitabilityScore": 22,
+      "nonLivingCount": 1,
+      "viableCount": 1,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    },
+    {
+      "body": "venus",
+      "lat": 78,
+      "regime": "polar",
+      "overallSuitabilityScore": 22,
+      "nonLivingCount": 1,
+      "viableCount": 1,
+      "orderingInvariantPassed": true,
+      "biosignatureSummary": "Tracked"
+    }
+  ],
+  "cachePerformance": {
+    "coldSamples": 50,
+    "l2Samples": 50,
+    "l1Samples": 500,
+    "coldMeanMs": 7.4902,
+    "coldP95Ms": 21.3329,
+    "l2MeanMs": 0.1708,
+    "l2P95Ms": 0.4189,
+    "l1MeanMs": 0.0014,
+    "l1P95Ms": 0.0018,
+    "l1SpeedupOverCold": 5326.53,
+    "l1SpeedupOverL2": 121.43
+  }
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430" style="background:#ffffff;font-family:Inter,Segoe UI,Arial,sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <text x="410" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Project Lunar Terra — Cloud-Native System Architecture</text>
+
+  <rect x="20" y="48" width="230" height="355" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="135" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">Frontend (React 18 + R3F)</text>
+  
+    <rect x="35" y="86" width="200" height="56" rx="10" fill="#ffffff" stroke="#60a5fa" stroke-width="1.8"/>
+    <text x="135" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">3D Cover & Observatory</text>
+    <text x="135" y="128" text-anchor="middle" font-size="10.5" fill="#475569">Three.js Starfield + GSAP Zoom</text>
+  
+    <rect x="35" y="158" width="200" height="56" rx="10" fill="#ffffff" stroke="#60a5fa" stroke-width="1.8"/>
+    <text x="135" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Glassmorphism Auth</text>
+    <text x="135" y="200" text-anchor="middle" font-size="10.5" fill="#475569">JWT Access/Refresh Rotation</text>
+  
+    <rect x="35" y="230" width="200" height="56" rx="10" fill="#ffffff" stroke="#60a5fa" stroke-width="1.8"/>
+    <text x="135" y="254" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">50 km Square Map View</text>
+    <text x="135" y="272" text-anchor="middle" font-size="10.5" fill="#475569">Pulsing Red Beacon (#FF3B30)</text>
+  
+    <rect x="35" y="302" width="200" height="56" rx="10" fill="#ffffff" stroke="#60a5fa" stroke-width="1.8"/>
+    <text x="135" y="326" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Habitability & Timeline</text>
+    <text x="135" y="344" text-anchor="middle" font-size="10.5" fill="#475569">Non-Living Top + 3-Epoch Strip</text>
+
+  <rect x="290" y="48" width="240" height="355" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="410" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">Backend (Node.js + Express)</text>
+  
+    <rect x="308" y="86" width="204" height="56" rx="10" fill="#ffffff" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="410" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Auth & User Router</text>
+    <text x="410" y="128" text-anchor="middle" font-size="10.5" fill="#475569">Bcrypt-12 + Rate Limiter</text>
+  
+    <rect x="308" y="158" width="204" height="56" rx="10" fill="#ffffff" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="410" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">NasaImageryService</text>
+    <text x="410" y="200" text-anchor="middle" font-size="10.5" fill="#475569">1:1 Swath + WMTS Tile Mapping</text>
+  
+    <rect x="308" y="230" width="204" height="56" rx="10" fill="#ffffff" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="410" y="254" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">PlanetaryMetricsService</text>
+    <text x="410" y="272" text-anchor="middle" font-size="10.5" fill="#475569">10 Coordinate-Only Parameters</text>
+  
+    <rect x="308" y="302" width="204" height="56" rx="10" fill="#ffffff" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="410" y="326" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">HabitabilityService</text>
+    <text x="410" y="344" text-anchor="middle" font-size="10.5" fill="#475569">Hazard Ranking + Biosignatures</text>
+
+  <rect x="570" y="48" width="230" height="355" rx="12" fill="#fefce8" stroke="#fde047" stroke-width="1.5"/>
+  <text x="685" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="#a16207">Data &amp; Spatial Cache</text>
+  
+    <rect x="585" y="100" width="200" height="64" rx="10" fill="#ffffff" stroke="#facc15" stroke-width="1.8"/>
+    <text x="685" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">L1 In-Memory Cache</text>
+    <text x="685" y="142" text-anchor="middle" font-size="10.5" fill="#475569">0.05° Buckets (0.0014 ms)</text>
+  
+    <rect x="585" y="194" width="200" height="64" rx="10" fill="#ffffff" stroke="#facc15" stroke-width="1.8"/>
+    <text x="685" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">L2 Dual-Mode DB</text>
+    <text x="685" y="236" text-anchor="middle" font-size="10.5" fill="#475569">PostgreSQL / SQLite (0.1708 ms)</text>
+  
+    <rect x="585" y="288" width="200" height="64" rx="10" fill="#ffffff" stroke="#facc15" stroke-width="1.8"/>
+    <text x="685" y="312" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">NASA / USGS WMTS</text>
+    <text x="685" y="330" text-anchor="middle" font-size="10.5" fill="#475569">LRO, MRO, MODIS, MESSENGER</text>
+
+  <line x1="235" y1="186" x2="306" y2="114" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="235" y1="258" x2="306" y2="186" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="235" y1="268" x2="306" y2="258" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="235" y1="330" x2="306" y2="330" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <line x1="512" y1="258" x2="583" y2="132" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="512" y1="264" x2="583" y2="226" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="512" y1="186" x2="583" y2="320" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+</svg>
